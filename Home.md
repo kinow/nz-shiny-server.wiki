@@ -20,6 +20,7 @@ The servers were provided by our Cloud solution with a default firewall & securi
 In order to ease installation of the packages with Ansible, we also executed a few commands.
 
 * `apt update && apt upgrade -y`
+* `apt-get -y install python`
 
 ## Configuration Management
 
