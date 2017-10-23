@@ -27,7 +27,7 @@ In order to ease installation of the packages with Ansible, we also executed a f
 Once you have the server up and ready to serve, you must execute Ansible.
 
 ```
-kinow@ranma:~/Development/infra/workspace/nz-shiny-server/infra$ ansible-playbook -v -u ubuntu -s -i hosts --limit=catalyst playbook.yml
+ansible-playbook -v -u ubuntu -s -i hosts --limit=catalyst playbook.yml
 ```
 
 That will take a long time, due to the list of R packages to be installed. Alternatively, you can comment out that portion from the playbook, and install it later.
