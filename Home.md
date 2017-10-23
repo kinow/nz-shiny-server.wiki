@@ -32,3 +32,6 @@ ansible-playbook -v -u ubuntu -s -i hosts --limit=catalyst playbook.yml
 
 That will take a long time, due to the list of R packages to be installed. Alternatively, you can comment out that portion from the playbook, and install it later.
 
+## Testing the installation
+
+You have a few different way to proceed for testing it. You can invoke R in a terminal in the server, and run some scripts with some of the modules installed. Or you can open your browser and go to the server NGINX site, which should serve the default R Shiny installation page.
