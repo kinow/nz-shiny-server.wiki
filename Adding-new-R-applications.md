@@ -1,4 +1,4 @@
-Adding new R applications consists in a few simple steps:
+Adding new R applications consists of a few simple steps:
 
 - Mapping all the dependencies required to install the application. If possible, remove the ones that we have already installed in the server
 - Copy an existing task that deploys another application. e.g. https://github.com/kinow/nz-shiny-server/blob/a5a4f9f0e43715ae22c8cd651c117fab5d40d8b4/infra/roles/rapps/tasks/nz_river_app.yml
